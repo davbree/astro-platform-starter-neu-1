@@ -2,7 +2,9 @@
   "name": "astro-netlify-platform-starter",
   "type": "module",
   "version": "0.1.0",
-  "engines": { "npm": "9" },
+  "engines": {
+    "npm": "9"
+  },
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
@@ -29,6 +31,8 @@
     "unique-names-generator": "^4.7.1"
   },
   "devDependencies": {
+    "@stackbit/cms-git": "^1.0.38",
+    "@stackbit/types": "^2.1.15",
     "@types/blobshape": "^1.0.3",
     "@types/node": "^20.12.7",
     "daisyui": "^4.10.2"
